@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b9e8e4" />
+  <title>NYOM 🦋</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="preloader" class="screen preloader">
+    <div class="butterfly" aria-hidden="true"><span>🦋</span></div>
+    <h1 class="brand">NYOM</h1>
+    <p class="preloader-caption">un pequeño mundo lleno de magia</p>
+  </main>
+
+  <main id="intro" class="screen intro hidden" aria-label="Introducción">
+    <video id="introVideo" class="full-video" autoplay muted playsinline preload="auto">
+      <source src="assets/video-nyom.mp4" type="video/mp4" />
+    </video>
+    <div class="intro-shade"></div>
+    <div id="enterWrap" class="enter-wrap hidden">
+      <p class="intro-note">Bienvenid@ a mi pequeño mundo</p>
+      <button id="enterButton" class="enter-button">ENTRAR <span>♡</span></button>
+    </div>
+  </main>
+
+  <main id="profile" class="screen profile hidden" aria-label="Perfil de NYOM">
+    <video id="profileVideo" class="full-video profile-video" autoplay muted loop playsinline>
+      <source src="assets/video-nyom.mp4" type="video/mp4" />
+    </video>
+    <div class="profile-overlay"></div>
+    <section class="glass-card">
+      <div class="card-heading">
+        <span class="tiny-butterfly">🦋</span>
+        <p class="eyebrow">BIENVENID@ A MI MUNDO</p>
+        <h2>¡Un poquito sobre mí!</h2>
+        <span class="heading-line"></span>
+      </div>
+      <div class="lyrics-window" id="lyricsWindow">
+        <div class="lyrics-track" id="lyricsTrack">
+          <p>🌸 Soy una chica alegre, de alma libre y corazón bonito. 🦋</p>
+          <p>Me encanta disfrutar de la tranquilidad, la paz y las buenas vibras que transmiten las personas. ✨</p>
+          <p>Soy respetuosa, cariñosa y valoro muchísimo a quienes hacen más bonitos mis días. 💗</p>
+          <p>🎂 Mi cumpleaños es en diciembre. 🎀</p>
+          <p>✈️ Amo viajar, conocer nuevos lugares y coleccionar momentos inolvidables. 🌎</p>
+          <p>🐾 Soy una amante de los animalitos; si tuviera todo el dinero del mundo, lo dedicaría a protegerlos, cuidarlos y darles todo el amor que merecen. 🐶🐱💖</p>
+          <p>Porque hay algo en lo que creo profundamente:</p>
+          <p class="quote">«Hasta que uno no ha amado a un animal, una parte de su alma permanece dormida». 🐾❤️</p>
+          <p class="special-title">💘 Y hablando de personas especiales...</p>
+          <p>Hay alguien que tiene un lugar muy especial en mi corazón. 🥹❤️ Mi complemento, mi amigo, mi confidente, mi compañero de aventuras y esa personita que hace que todo sea un poquito más bonito.</p>
+          <p class="gatito">Mi querido <strong>Gatito Volador</strong>. 🐱🪽💕</p>
+        </div>
+      </div>
+      <div class="card-footer"><span>♡</span> NYOM <span>♡</span></div>
+    </section>
+    <div class="floating-decor decor-one">♡</div><div class="floating-decor decor-two">✧</div><div class="floating-decor decor-three">🐾</div>
+    <a class="gatito-link" href="https://xat.me/xgatov" target="_blank" rel="noopener noreferrer" aria-label="Visitar el perfil de mi Gatito en xat.me">
+      <span class="gatito-link-heart" aria-hidden="true">♡</span>
+      <span class="gatito-link-copy">
+        <span class="gatito-link-title">MI GATITO <span aria-hidden="true">🐱</span></span>
+        <span class="gatito-link-date">08/12/2026 💕</span>
+        <span class="gatito-link-action">VER SU PERFIL ↗</span>
+      </span>
+    </a>
+    <audio id="backgroundMusic" src="assets/musica-nyom.mp3" preload="auto" loop></audio>
+    <button id="soundButton" class="sound-button" aria-label="Activar o pausar música">♫ <span>SONIDO</span></button>
+  </main>
+  <div id="heartLayer" class="heart-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

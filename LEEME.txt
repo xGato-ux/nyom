@@ -1,0 +1,18 @@
+NYOM - página personal
+
+1. Descomprime la carpeta NYOM.
+2. Abre la carpeta en Visual Studio Code.
+3. Abre index.html en el navegador. Recomendado: extensión Live Server en VS Code y clic derecho > Open with Live Server.
+4. Los archivos multimedia están en assets/:
+   - video-nyom.mp4
+   - musica-nyom.mp3
+
+Para cambiar los videos o la canción, reemplaza los archivos dentro de assets conservando esos nombres, o cambia sus rutas en index.html.
+
+Notas:
+- El video proporcionado dura aproximadamente 4 segundos; por eso la introducción muestra el botón al terminar el clip.
+- El mismo video se repite en bucle en el perfil.
+- La música comienza con el clic en ENTRAR porque los navegadores bloquean el audio automático antes de una interacción del visitante.
+- La animación de texto es una presentación karaoke automática, no está sincronizada palabra por palabra con la canción.
+
+5. En el perfil encontrarás una tarjeta flotante "MI GATITO 🐱" con la fecha 08/12/2026 💕. Al hacer clic, abre https://xat.me/xgatov en una pestaña nueva.
